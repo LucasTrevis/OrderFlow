@@ -9,14 +9,6 @@ API REST de gerenciamento de pedidos criada com Java 21, Spring Boot, Gradle e H
 - Extensões recomendadas: Extension Pack for Java e Spring Boot Extension Pack
 - Gradle 8.14+ (ou use o Gradle Wrapper, se disponível no seu ambiente)
 
-## Como abrir no VS Code
-
-1. Extraia o ZIP.
-2. No VS Code, escolha **File > Open Folder** e selecione a pasta `orderflow-h2`.
-3. Instale as extensões recomendadas quando o VS Code solicitar.
-4. Aguarde a importação do projeto Gradle.
-5. Confira se o VS Code está usando JDK 21.
-
 ## Executar
 
 Se você tem Gradle instalado:
