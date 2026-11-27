@@ -1,0 +1,180 @@
+target/
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store
+
+# ==========================================
+# ORDERFLOW API - GITIGNORE
+# Java 21 | Spring Boot | Gradle | VS Code
+# ==========================================
+
+# ---------- Java ----------
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+javac.*.args
+*.jmod
+
+# ---------- Gradle ----------
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# ---------- Maven (proteção adicional) ----------
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# ---------- Spring Boot ----------
+application-local.properties
+application-local.yml
+application-local.yaml
+application-dev.properties
+application-dev.yml
+application-dev.yaml
+application-prod.properties
+application-prod.yml
+application-prod.yaml
+application-secret.properties
+application-secret.yml
+application-secret.yaml
+
+# ---------- Environment / Secrets ----------
+.env
+.env.*
+!.env.example
+*.env
+!.env.example
+
+secrets/
+secret/
+secrets.*
+credentials/
+credentials.*
+*.secret
+*.secrets
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*.cer
+
+# ---------- Cloud / Infrastructure credentials ----------
+.aws/
+.azure/
+.gcloud/
+.kube/
+terraform.tfstate
+terraform.tfstate.*
+*.tfvars
+*.tfvars.json
+
+# ---------- Database ----------
+*.db
+*.sqlite
+*.sqlite3
+*.mv.db
+*.trace.db
+*.lock.db
+data/
+database/
+db-data/
+
+# ---------- Logs ----------
+*.log
+logs/
+log/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ---------- VS Code ----------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+!.vscode/launch.example.json
+.history/
+
+# ---------- IntelliJ / JetBrains ----------
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ---------- Eclipse ----------
+.project
+.classpath
+.settings/
+.factorypath
+.springBeans
+.sts4-cache/
+
+# ---------- NetBeans ----------
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ---------- OS ----------
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+.Spotlight-V100/
+.Trashes/
+ehthumbs.db
+
+# ---------- Temporary files ----------
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.old
+*.orig
+*.rej
+*~
+.cache/
+tmp/
+temp/
+
+# ---------- Archives / generated packages ----------
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# ---------- Coverage / Test reports ----------
+coverage/
+jacoco/
+jacoco.exec
+*.exec
+test-results/
+reports/
+
+# ---------- Miscellaneous ----------
+.DS_Store?
+*.stackdump
+*.pid
+*.seed
